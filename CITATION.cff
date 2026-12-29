@@ -1,0 +1,48 @@
+{
+  "cff-version": "1.2.0",
+  "message": "Please cite this version of the dataset.",
+  "type": "dataset",
+  "authors": [
+    {
+      "family-names": "Chu",
+      "given-names": "Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914"
+    }
+  ],
+  "title": "《眼目明辨》（衣關甫軒口授，衣關順菴撰述，文化七年序，千葉大學附屬圖書館亥鼻分館，國書 300054665） / Ganmoku meiben — Ophthalmology in Edo Japan (1810 Preface, Chiba 64301)",
+  "url": "https://github.com/poplolioi11/chiba-300054665-ganmoku-meiben/releases/tag/v0.1.0",
+  "version": "0.1.0",
+  "date-released": "2026-12-29",
+  "keywords": [
+    "醫學史",
+    "History of medicine",
+    "日本醫學史",
+    "History of medicine in Japan",
+    "眼科",
+    "Ophthalmology",
+    "眼科史",
+    "History of ophthalmology",
+    "眼睛",
+    "Eye",
+    "眼病",
+    "Eye diseases",
+    "眼部解剖",
+    "Ocular anatomy",
+    "醫學插圖",
+    "Medical illustration",
+    "醫學術語",
+    "Medical terminology",
+    "江戶時代",
+    "Edo period",
+    "日語史",
+    "History of Japanese",
+    "片假名",
+    "Katakana",
+    "數位人文",
+    "Digital humanities",
+    "眼目明辨",
+    "Ganmoku meiben"
+  ],
+  "repository-code": "https://github.com/poplolioi11/chiba-300054665-ganmoku-meiben",
+  "license": "CC-BY-4.0"
+}
